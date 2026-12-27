@@ -1,85 +1,79 @@
 {
- "generated_at_ist": "2026-12-27T03:29:56",
+ "generated_at_ist": "2026-12-27T07:09:20",
  "stats": {
-  "total_observations": 6694,
+  "total_observations": 6700,
   "cities": 6,
   "collecting_since": "2026-06-08 00:11:45"
  },
  "latest": [
   {
-   "timestamp_ist": "2026-12-27 03:29:55",
+   "timestamp_ist": "2026-12-27 07:09:18",
    "city": "Bengaluru",
-   "temperature_c": 18.8,
-   "humidity_pct": 89.0,
-   "wind_speed_kmh": 11.0,
-   "precipitation_mm": 0.0,
-   "pm2_5": 15.0,
-   "pm10": 17.6,
-   "us_aqi": 79.0
-  },
-  {
-   "timestamp_ist": "2026-12-27 03:29:55",
-   "city": "Chennai",
-   "temperature_c": 25.9,
-   "humidity_pct": 66.0,
-   "wind_speed_kmh": 8.7,
-   "precipitation_mm": 0.0,
-   "pm2_5": 18.0,
-   "pm10": 24.0,
-   "us_aqi": 67.0
-  },
-  {
-   "timestamp_ist": "2026-12-27 03:29:55",
-   "city": "Delhi",
-   "temperature_c": 16.2,
-   "humidity_pct": 93.0,
-   "wind_speed_kmh": 3.8,
-   "precipitation_mm": 0.0,
-   "pm2_5": 135.5,
-   "pm10": 139.2,
-   "us_aqi": 188.0
-  },
-  {
-   "timestamp_ist": "2026-12-27 03:29:55",
-   "city": "Gurugram",
-   "temperature_c": 16.3,
-   "humidity_pct": 95.0,
-   "wind_speed_kmh": 7.1,
-   "precipitation_mm": 0.0,
-   "pm2_5": 128.5,
-   "pm10": 132.2,
-   "us_aqi": 187.0
-  },
-  {
-   "timestamp_ist": "2026-12-27 03:29:55",
-   "city": "Mumbai",
-   "temperature_c": 22.0,
-   "humidity_pct": 49.0,
-   "wind_speed_kmh": 11.0,
-   "precipitation_mm": 0.0,
-   "pm2_5": 75.4,
-   "pm10": 81.3,
-   "us_aqi": 156.0
-  },
-  {
-   "timestamp_ist": "2026-12-27 03:29:55",
-   "city": "New York",
-   "temperature_c": 4.4,
-   "humidity_pct": 52.0,
-   "wind_speed_kmh": 13.9,
+   "temperature_c": 19.0,
+   "humidity_pct": 83.0,
+   "wind_speed_kmh": 11.9,
    "precipitation_mm": 0.0,
    "pm2_5": 12.1,
-   "pm10": 13.0,
-   "us_aqi": 42.0
+   "pm10": 14.6,
+   "us_aqi": 75.0
+  },
+  {
+   "timestamp_ist": "2026-12-27 07:09:19",
+   "city": "Chennai",
+   "temperature_c": 25.8,
+   "humidity_pct": 66.0,
+   "wind_speed_kmh": 5.8,
+   "precipitation_mm": 0.0,
+   "pm2_5": 14.5,
+   "pm10": 19.6,
+   "us_aqi": 66.0
+  },
+  {
+   "timestamp_ist": "2026-12-27 07:09:18",
+   "city": "Delhi",
+   "temperature_c": 15.3,
+   "humidity_pct": 97.0,
+   "wind_speed_kmh": 7.3,
+   "precipitation_mm": 0.0,
+   "pm2_5": 136.9,
+   "pm10": 140.2,
+   "us_aqi": 192.0
+  },
+  {
+   "timestamp_ist": "2026-12-27 07:09:19",
+   "city": "Gurugram",
+   "temperature_c": 15.4,
+   "humidity_pct": 96.0,
+   "wind_speed_kmh": 6.1,
+   "precipitation_mm": 0.0,
+   "pm2_5": 135.5,
+   "pm10": 138.8,
+   "us_aqi": 190.0
+  },
+  {
+   "timestamp_ist": "2026-12-27 07:09:19",
+   "city": "Mumbai",
+   "temperature_c": 21.5,
+   "humidity_pct": 40.0,
+   "wind_speed_kmh": 11.1,
+   "precipitation_mm": 0.0,
+   "pm2_5": 56.6,
+   "pm10": 61.2,
+   "us_aqi": 158.0
+  },
+  {
+   "timestamp_ist": "2026-12-27 07:09:19",
+   "city": "New York",
+   "temperature_c": 4.0,
+   "humidity_pct": 62.0,
+   "wind_speed_kmh": 9.8,
+   "precipitation_mm": 0.0,
+   "pm2_5": 16.0,
+   "pm10": 16.8,
+   "us_aqi": 48.0
   }
  ],
  "series": [
-  {
-   "timestamp_ist": "2026-12-05 16:22:10",
-   "city": "Bengaluru",
-   "temperature_c": 27.5,
-   "us_aqi": 60.0
-  },
   {
    "timestamp_ist": "2026-12-06 02:09:33",
    "city": "Bengaluru",
@@ -411,10 +405,10 @@
    "us_aqi": 79.0
   },
   {
-   "timestamp_ist": "2026-12-05 16:22:11",
-   "city": "Chennai",
-   "temperature_c": 28.0,
-   "us_aqi": 88.0
+   "timestamp_ist": "2026-12-27 07:09:18",
+   "city": "Bengaluru",
+   "temperature_c": 19.0,
+   "us_aqi": 75.0
   },
   {
    "timestamp_ist": "2026-12-06 02:09:34",
@@ -747,10 +741,10 @@
    "us_aqi": 67.0
   },
   {
-   "timestamp_ist": "2026-12-05 16:22:11",
-   "city": "Delhi",
-   "temperature_c": 22.0,
-   "us_aqi": 217.0
+   "timestamp_ist": "2026-12-27 07:09:19",
+   "city": "Chennai",
+   "temperature_c": 25.8,
+   "us_aqi": 66.0
   },
   {
    "timestamp_ist": "2026-12-06 02:09:33",
@@ -1083,10 +1077,10 @@
    "us_aqi": 188.0
   },
   {
-   "timestamp_ist": "2026-12-05 16:22:11",
-   "city": "Gurugram",
-   "temperature_c": 22.7,
-   "us_aqi": 243.0
+   "timestamp_ist": "2026-12-27 07:09:18",
+   "city": "Delhi",
+   "temperature_c": 15.3,
+   "us_aqi": 192.0
   },
   {
    "timestamp_ist": "2026-12-06 02:09:34",
@@ -1419,10 +1413,10 @@
    "us_aqi": 187.0
   },
   {
-   "timestamp_ist": "2026-12-05 16:22:11",
-   "city": "Mumbai",
-   "temperature_c": 29.6,
-   "us_aqi": 181.0
+   "timestamp_ist": "2026-12-27 07:09:19",
+   "city": "Gurugram",
+   "temperature_c": 15.4,
+   "us_aqi": 190.0
   },
   {
    "timestamp_ist": "2026-12-06 02:09:34",
@@ -1755,10 +1749,10 @@
    "us_aqi": 156.0
   },
   {
-   "timestamp_ist": "2026-12-05 16:22:11",
-   "city": "New York",
-   "temperature_c": 12.4,
-   "us_aqi": 61.0
+   "timestamp_ist": "2026-12-27 07:09:19",
+   "city": "Mumbai",
+   "temperature_c": 21.5,
+   "us_aqi": 158.0
   },
   {
    "timestamp_ist": "2026-12-06 02:09:34",
@@ -2089,68 +2083,74 @@
    "city": "New York",
    "temperature_c": 4.4,
    "us_aqi": 42.0
+  },
+  {
+   "timestamp_ist": "2026-12-27 07:09:19",
+   "city": "New York",
+   "temperature_c": 4.0,
+   "us_aqi": 48.0
   }
  ],
  "daily": [
   {
    "day": "2026-12-27",
    "city": "Bengaluru",
-   "avg_temperature_c": 18.8,
+   "avg_temperature_c": 18.9,
    "min_temperature_c": 18.8,
-   "max_temperature_c": 18.8,
-   "avg_us_aqi": 79.0,
+   "max_temperature_c": 19.0,
+   "avg_us_aqi": 77.0,
    "max_pm2_5": 15.0,
-   "observations": 1
+   "observations": 2
   },
   {
    "day": "2026-12-27",
    "city": "Chennai",
    "avg_temperature_c": 25.9,
-   "min_temperature_c": 25.9,
+   "min_temperature_c": 25.8,
    "max_temperature_c": 25.9,
    "avg_us_aqi": 67.0,
    "max_pm2_5": 18.0,
-   "observations": 1
+   "observations": 2
   },
   {
    "day": "2026-12-27",
    "city": "Delhi",
-   "avg_temperature_c": 16.2,
-   "min_temperature_c": 16.2,
+   "avg_temperature_c": 15.8,
+   "min_temperature_c": 15.3,
    "max_temperature_c": 16.2,
-   "avg_us_aqi": 188.0,
-   "max_pm2_5": 135.5,
-   "observations": 1
+   "avg_us_aqi": 190.0,
+   "max_pm2_5": 136.9,
+   "observations": 2
   },
   {
    "day": "2026-12-27",
    "city": "Gurugram",
-   "avg_temperature_c": 16.3,
-   "min_temperature_c": 16.3,
+   "avg_temperature_c": 15.9,
+   "min_temperature_c": 15.4,
    "max_temperature_c": 16.3,
-   "avg_us_aqi": 187.0,
-   "max_pm2_5": 128.5,
-   "observations": 1
+   "avg_us_aqi": 189.0,
+   "max_pm2_5": 135.5,
+   "observations": 2
   },
   {
    "day": "2026-12-27",
    "city": "Mumbai",
-   "avg_temperature_c": 22.0,
-   "min_temperature_c": 22.0,
+   "avg_temperature_c": 21.8,
+   "min_temperature_c": 21.5,
    "max_temperature_c": 22.0,
-   "avg_us_aqi": 156.0,
+   "avg_us_aqi": 157.0,
    "max_pm2_5": 75.4,
-   "observations": 1
+   "observations": 2
   },
   {
    "day": "2026-12-27",
    "city": "New York",
-   "avg_temperature_c": 4.4,
-   "min_temperature_c": 4.4,
+   "avg_temperature_c": 4.2,
+   "min_temperature_c": 4.0,
    "max_temperature_c": 4.4,
-   "avg_us_aqi": 42.0,
-   "max_pm2_5": 12.1,
-   "observations": 1
+   "avg_us_aqi": 45.0,
+   "max_pm2_5": 16.0,
+   "observations": 2
   },
   {
    "day": "2026-12-26",
